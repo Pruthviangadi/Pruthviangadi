@@ -51,8 +51,10 @@ class PruthviAngadi {
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/Pruthviangadi  
-- LinkedIn: https://linkedin.com  
-- Email: yourmail@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/fakkirashetti-angadi-a89067256/
+- Email: fakkirashettimangadi@gmail.com
+- Portfolio : https://portfolio-website-eta-one-54.vercel.app/
+  
 
 ---
 
