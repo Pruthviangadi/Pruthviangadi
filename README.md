@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm <span style="color:#64ffda;">Pruthvi Angadi</span>
+# 👋 Hi, I'm <span style="color:#64ffda;">Fakkirashetti Angadi</span>
 
 ### 🚀 Full Stack Developer | Java Enthusiast | Tech Learner
 
@@ -20,12 +20,12 @@
 ## 👨‍💻 About Me
 
 ```java
-class PruthviAngadi {
+class Fakkirashetti Angadi {
     String role = "Full Stack Developer (Fresher)";
     String location = "India 🇮🇳";
 
     String[] skills = {
-        "Java", "HTML", "CSS", "JavaScript", "SQL"
+        "Java", "HTML", "CSS", "JavaScript", "SQL", "Spring Boot"
     };
 
     String passion = "Learning, building projects & growing as a developer 🚀";
